@@ -1,0 +1,36 @@
+<html>
+<head>
+<title>form validation</title>
+</head>
+<body>
+<a href="pets1.html"> next</a>
+
+<h2>regitration form</h2>
+<h2 id="message">Welcome!</h2>
+<form>
+Name:
+<input type="text" name="name" required>
+<br><br>
+Email:
+<input type="email" name="email" required>
+<br><br>
+Password:
+<input type="password" name="password" minlength="6" required>
+<br><br>
+Age:
+<input type="number" name="age" min="18" max="60" required>
+<br><br>
+Radio button:
+<input type="radio" name="radio" required>
+
+</form>
+<button onclick="changeText()">click Me</button>
+<script>
+function changeText() {
+document.getElementById("message").innerHTML = "Hello Freshers!";
+}
+</script>
+
+</body>
+</html>
+
